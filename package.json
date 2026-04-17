@@ -1,0 +1,59 @@
+{
+  "name": "mercadona-cli",
+  "version": "1.0.0",
+  "description": "Unofficial CLI for Mercadona's private web API",
+  "type": "module",
+  "bin": {
+    "mercadona": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "prepack": "npm run build",
+    "start": "node dist/index.js",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mercadona",
+    "cli",
+    "grocery",
+    "shopping",
+    "automation",
+    "unofficial"
+  ],
+  "author": "mercadona-cli contributors",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juanrubio/mercadona-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/juanrubio/mercadona-cli/issues"
+  },
+  "homepage": "https://github.com/juanrubio/mercadona-cli#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "cli-table3": "^0.6.5",
+    "commander": "^14.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "tsup": "^8.5.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
